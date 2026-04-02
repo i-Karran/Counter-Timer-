@@ -1,0 +1,114 @@
+.wpt-box {
+    display: flex;
+    gap: 10px;
+}
+
+.wpt-box div {
+    background: #222;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    border-radius: 6px;
+    min-width: 50px;
+}
+
+.wpt-box span {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.wpt-box small {
+    font-size: 10px;
+    opacity: 0.7;
+}
+
+.wpt-minimal {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.wpt-flip {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: nowrap; /* ✅ force single row */
+}
+
+.flip-box {
+    text-align: center;
+    flex: 0 0 auto; /* ✅ do NOT stretch */
+    min-width: 45px;
+}
+
+.flip-inner {
+    background: #111;
+    color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    transform-origin: top;
+    transition: transform 0.4s ease;
+}
+
+
+
+.flip-number {
+    display: block;
+}
+
+.flip-box small {
+    font-size: 10px;
+    opacity: 0.7;
+}
+
+.wpt-circular-wrap {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.wpt-circle {
+  position: relative;
+  width: 90px;
+  height: 90px;
+}
+
+.wpt-circle svg {
+  transform: rotate(-90deg);
+}
+
+.wpt-circle .bg {
+  fill: none;
+  stroke: #333;
+  stroke-width: 6;
+}
+
+.wpt-circle .progress {
+  fill: none;
+  stroke: #00bcd4;
+  stroke-width: 6;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.4s linear;
+}
+
+.wpt-circle-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+}
+
+.wpt-circle-text span {
+  display: block;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.wpt-circle-text small {
+  font-size: 10px;
+  opacity: 0.7;
+}
